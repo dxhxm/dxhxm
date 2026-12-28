@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Daham Jayakody 👋</h2>
 
 <p align="center">
-  <b>Cloud & DevOps Enthusiast</b><br>
+  <b>DevOps & SRE Enthusiast</b><br>
   Building reliable, secure systems and automating infrastructure.
 </p>
 
